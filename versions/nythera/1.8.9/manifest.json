@@ -1,0 +1,16 @@
+{
+  "id": "nythera-1.8.9",
+  "name": "Nythera 1.8.9",
+  "mc_version": "1.8.9",
+  "loader": "forge",
+  "loader_version": null,
+  "description": "Nythera Client oficial Minecraft 1.8.9.",
+  "mods_archive": "versions/nythera/1.8.8/mods.zip",
+  "config_archive": "versions/nythera/1.8.9/config.zip",
+  "background": "versions/nythera/1.8.9/background.png",
+  "min_ram_mb": 4096,
+  "recommended_ram_mb": 6144,
+  "changelog": [
+    "First Update Nythera Client 1.8.9"
+  ]
+}
