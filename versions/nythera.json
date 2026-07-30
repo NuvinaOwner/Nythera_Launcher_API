@@ -13,5 +13,6 @@
       "subtitle": "Nythera Client For 1.8.9",
       "manifest": "versions/nythera/1.8.9/manifest.json",
       "background": "versions/nythera/1.8.9/background.png"
-    },
+    }
+  ]
 }
