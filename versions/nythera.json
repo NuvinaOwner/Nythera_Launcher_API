@@ -14,17 +14,5 @@
       "manifest": "versions/nythera/1.8.9/manifest.json",
       "background": "versions/nythera/1.8.9/background.png"
     },
-    {
-      "id": "nythera-1.20.1",
-      "label": "NYTHERA 1.20",
-      "mc_version": "1.20.1",
-      "loader": "fabric",
-      "category": "Popular",
-      "g1": "#4a7c1f",
-      "g2": "#84c76e",
-      "subtitle": "Modpack Nythera para 1.20",
-      "manifest": "versions/nythera/1.20.1/manifest.json",
-      "background": "versions/nythera/1.20.1/background.png"
-    }
   ]
 }
