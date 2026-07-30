@@ -7,12 +7,24 @@
       "label": "NYTHERA 1.8.9",
       "mc_version": "1.8.9",
       "loader": "forge",
-      "category": "Pvp",
+      "category": "Atual",
       "g1": "#3d4a5f",
       "g2": "#6b7b95",
       "subtitle": "Nythera Client For 1.8.9",
       "manifest": "versions/nythera/1.8.9/manifest.json",
       "background": "versions/nythera/1.8.9/background.png"
+    },
+    {
+      "id": "nythera-1.20.1",
+      "label": "Disabled 1.20",
+      "mc_version": "1.20.1",
+      "loader": "fabric",
+      "category": "Disabled",
+      "g1": "#4a7c1f",
+      "g2": "#84c76e",
+      "subtitle": "(DISABLED) Modpack Nythera para 1.20",
+      "manifest": "versions/nythera/1.20.1/manifest.json",
+      "background": "versions/nythera/1.20.1/background.png"
     }
   ]
 }
